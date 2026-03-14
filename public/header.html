@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="result">
+        <div id="head-container">
+            <div id="login-container" class="">
+                <h2>Login</h2>
+                <p id="logUholder">Username</p>
+                <input type="text" placeholder="username" id="logUser">
+                <p id="logPholder">Password</p>
+                <input type="password" placeholder="password" id="logPass">
+                <button onclick="submitLogin()">Login</button>
+                <button id="switchRegBtn" onclick="switchToReg()">Don't have an account?</button>
+            </div>
+            <div id="register-container" class="deactive">
+                <h2>Register</h2>
+                <p>Username</p>
+                <input type="text" placeholder="username" id="regUser">
+                <p>Password</p>
+                <input type="password" placeholder="password" id="regPass">
+                <button onclick="submitRegister()">Register</button>
+                <button id="switchLogBtn" onclick="switchToLog()">already have an account?</button>
+            </div>
+        </div>
+        
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
